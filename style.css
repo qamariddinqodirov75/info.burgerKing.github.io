@@ -1,0 +1,15 @@
+.div {
+    border-radius: 30px;
+    border-color: black;
+    text-align: center;
+    background-color: rgb(198, 234, 255);
+    margin: 300px;
+    padding: 50px;
+    
+    
+
+}
+body
+{
+    background-color: rgb(19, 125, 164);
+}
